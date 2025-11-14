@@ -1,0 +1,116 @@
+{
+  "name": "Demelyn Concepcion",
+  "title": "AI-First Software Engineer · Web Developer · IT Student",
+  "location": "P-6, San Isidro, Damulog, Bukidnon",
+  "email": "demelynconcepcion02052005@gmail.com",
+  "phone": "09702409812",
+  "facebook": "https://www.facebook.com/share/17FPmnxVqp/",
+  "github": "https://github.com/concepciondemelyn332-dotcom",
+  "avatar": "avatar.png",
+  "resume": "resume.pdf",
+  "about": "I’m a 3rd-year college student passionate about coding, design, and digital editing. I enjoy creating projects that blend creativity with technology, transforming ideas into functional and visually appealing digital solutions. I am always eager to learn new tools, explore innovative concepts, and challenge myself with more advanced tasks. With a strong interest in continuous improvement, I aim to make a meaningful impact by building designs and systems that are both efficient and engaging. I believe that every project is an opportunity to grow, innovate, and turn ideas into something meaningful. My goal is to continuously develop my skills and contribute to projects that inspire creativity and deliver real value. I am committed to expanding my knowledge, staying updated with modern technologies, and exploring new ways to improve my craft. I also enjoy working with others, sharing ideas, and gaining insights that help me grow both personally and professionally.",
+  "tech": [
+    {
+      "title": "Languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "HTML/CSS",
+        "C++"
+      ]
+    },
+    {
+      "title": "Frameworks & Libraries",
+      "items": [
+        "React",
+        "Node.js",
+        "Django",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Database",
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "SQLite",
+        "Firebase"
+      ]
+    },
+    {
+      "title": "Cloud & Hosting",
+      "items": [
+        "Firebase",
+        "AWS",
+        "Netlify",
+        "GitHub Pages"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Web / App Development",
+      "items": [
+        "Responsive HTML/CSS",
+        "JavaScript & React",
+        "REST APIs",
+        "Mobile basics (Flutter/Glide)"
+      ]
+    },
+    {
+      "title": "Design & Editing",
+      "items": [
+        "Figma UI/UX",
+        "Photoshop & Canva",
+        "Premiere Pro basics"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Git & GitHub",
+        "VS Code",
+        "Firebase"
+      ]
+    },
+    {
+      "title": "Soft skills",
+      "items": [
+        "Problem solving",
+        "Team collaboration",
+        "Time management"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "JavaEclipse / Visual Studio",
+      "company": "Grading System",
+      "years": "POS",
+      "description": "Developed applications using Java and C# in Eclipse/Visual Studio, including a student grading system for automated GWA tracking and a POS system for sales and inventory management."
+    },
+    {
+      "role": "Coding & Editing",
+      "company": "Freelance / Projects",
+      "years": "Ongoing",
+      "description": "Building small apps, editing digital content, and refining UI designs. Comfortable prototyping and building proof-of-concepts."
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information Technology",
+      "place": "Philippine Countryville College, Inc.",
+      "year": "3rd Year - Present"
+    },
+    {
+      "degree": "Major in Technopreneurship (Coursework)",
+      "place": "",
+      "year": ""
+    }
+  ],
+  "achievements": [
+    "Successfully defended Capstone Project / Thesis Proposal with positive feedback from the panel.",
+    "High grades in Programming and Database Management.",
+    "Consistent Dean’s Lister / Honor Roll."
+  ]
+}
